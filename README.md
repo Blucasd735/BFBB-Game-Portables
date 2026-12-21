@@ -56,7 +56,7 @@ Your support directly helps cover development time, hardware testing, and new po
 ### Credits & Acknowledgments
 - Documentation style and clear release formatting inspiration: **NextOS**
 - **PortMaster** community, **SDL2**, **OpenGL ES / Mali-G31** drivers, and the **RK3326 / R36S** testing community
-- Release workflow reference: [`Blucasd735/tssm-portmaster`](https://github.com/Blucasd735/tssm-portmaster/)
+- Release workflow reference: [`bfbbdecomp/bfbb`](https://github.com/bfbbdecomp/bfbb) and [`Blucasd735/tssm-portmaster`](https://github.com/Blucasd735/tssm-portmaster/)
 
 ### GitHub & Releases
 - https://github.com/Blucasd735/bfbb-portmaster/
@@ -96,26 +96,3 @@ Um port nativo Linux ARM64 construído com recompilação estática baseado na v
 - [x] MuOS
 - [x] ROCKNIX
 - [ ] Knulli
-
-### Informações Adicionais
-- Build *pre-release* / *release-candidate*.
-- **R36S (1296 MHz):** ~25–30 FPS durante o gameplay e nas *cutscenes* em tempo real.
-- Detecção automática de resolução de tela no *launcher*.
-- **Logs:** `ports/bfbb/logs` (e log de *profile* quando ativado).
-
-### Apoie o Projeto e Sponsors
-Portar jogos clássicos de forma nativa para Linux ARM64 em hardwares limitados como o R36S exige muitas horas de engenharia, análise de desempenho, depuração e otimização. Todos os *releases* permanecem gratuitos e de código aberto, no modelo em que o usuário fornece seus próprios arquivos, sem *paywalls*.
-
-Se você curte este port e quer ajudar a manter as atualizações e viabilizar novos ports ARM64 *open-source* para a comunidade, considere apoiar pelo GitHub Sponsors:
-
-- **GitHub Sponsors:** [https://github.com/sponsors/Blucasd735](https://github.com/sponsors/Blucasd735)
-
-Seu apoio ajuda diretamente a custear o tempo de desenvolvimento, testes em hardware e pesquisa para novos ports.
-
-### Créditos e Agradecimentos
-- Estilo de documentação e formatação de *release* inspirados em: **NextOS**
-- Comunidade **PortMaster**, **SDL2**, drivers **OpenGL ES / Mali-G31** e comunidade de testes **RK3326 / R36S**
-- Referência de fluxo de *release*: [`Blucasd735/tssm-portmaster`](https://github.com/Blucasd735/tssm-portmaster/)
-
-### GitHub & Releases
-- https://github.com/Blucasd735/bfbb-portmaster/

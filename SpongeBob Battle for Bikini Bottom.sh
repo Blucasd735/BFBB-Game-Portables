@@ -40,8 +40,10 @@ if [ -z "$GAMEDIR" ]; then
 fi
 
 cd "$GAMEDIR" || exit 1
-: > "$GAMEDIR/log.txt"
-exec > >(tee "$GAMEDIR/log.txt") 2>&1
+if grep -qx "logs=1" "$GAMEDIR/config/r36s_options.txt" 2>/dev/null; then
+  : > "$GAMEDIR/log.txt"
+  exec > >(tee "$GAMEDIR/log.txt") 2>&1
+fi
 
 mkdir -p "$GAMEDIR/cache/mesa" "$GAMEDIR/cache/progbin" "$GAMEDIR/config" "$GAMEDIR/gamedata"
 

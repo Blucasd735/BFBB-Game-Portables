@@ -9,8 +9,8 @@ Controles e Atalhos:
 - SELECT + START (nas duas ordens): encerra o jogo imediatamente.
 - SELECT (2x rapido, <= 450 ms): abre/fecha o R36S Quick Menu.
   Opcoes: FPS LIMIT (30/60/UNLIMITED), ASPECT RATIO (4:3/3:2/16:9),
-  RESOLUTION, DRAW DISTANCE (SHORT/MEDIUM/NORMAL), SHOW FPS, LOGS,
-  CHANGE BUTTONS e RESTORE DEFAULTS.
+  RESOLUTION, DRAW DISTANCE (SHORT/MEDIUM/NORMAL), SHADOWS (OFF/ON),
+  SHOW FPS, LOGS, CHANGE BUTTONS e RESTORE DEFAULTS.
   Configuracoes salvas em: config/r36s_options.txt
 
 Logs e Cache:
